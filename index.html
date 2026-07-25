@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Registration Form</h1>
+
+    <form>
+
+        <table class="form-table">
+
+            <tr>
+                <td>Full Name</td>
+                <td><input type="text" placeholder="Enter your full name" required></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td><input type="email" placeholder="Enter your email"></td>
+            </tr>
+
+            <tr>
+                <td>Phone Number</td>
+                <td><input type="tel" placeholder="Enter your phone number"></td>
+            </tr>
+
+            <tr>
+                <td>Password</td>
+                <td><input type="password" placeholder="Enter password"></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+
+                <td class="radio">
+                    <input type="radio" name="gender"> Male
+
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Department</td>
+
+                <td>
+                    <select>
+                        <option>EEE</option>
+                        <option>CSE</option>
+                        <option>ECE</option>
+                        <option>MECH</option>
+                        <option>CIVIL</option>
+                    </select>
+                </td>
+
+            </tr>
+
+            <tr>
+                <td>Skills</td>
+
+                <td class="check">
+
+                    <input type="checkbox"> HTML
+
+                    <input type="checkbox"> CSS
+
+                    <input type="checkbox"> JavaScript
+
+                </td>
+            </tr>
+
+            <tr>
+                <td>Address</td>
+
+                <td>
+
+                    <textarea rows="4" placeholder="Enter your address"></textarea>
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <div class="buttons">
+
+            <button type="submit">Register</button>
+
+            <button type="reset">Reset</button>
+
+        </div>
+
+    </form>
+
+    <h2>Student Details</h2>
+
+    <table class="student-table">
+
+        <tr>
+
+            <th>Roll No</th>
+
+            <th>Name</th>
+
+            <th>Department</th>
+
+            <th>Email</th>
+
+        </tr>
+
+        <tr>
+
+            <td>2403727710521008</td>
+
+            <td>Akilan G C</td>
+
+            <td>EEE</td>
+
+            <td>akilan@gmail.com</td>
+
+        </tr>
+
+        <tr>
+
+            <td>727724EUCSE001</td>
+
+            <td>Rahul</td>
+
+            <td>CSE</td>
+
+            <td>rahul@gmail.com</td>
+
+        </tr>
+
+        <tr>
+
+            <td>727724EUECE002</td>
+
+            <td>Anbu</td>
+
+            <td>ECE</td>
+
+            <td>anbu@gmail.com</td>
+
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>
